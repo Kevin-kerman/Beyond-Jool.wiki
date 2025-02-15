@@ -1,7 +1,18 @@
 # Other Options
-CKAN is also available, but some features will not be available.
+CKAN is also available, but some features will not be available- including, but not limited to-
+
+Anune, the third giant.
+
+Eeloo as a moon of Sarkin
 
 # Manual Download
 
+(using Mac as example)
+
 To start, download latest (1.4.3.1) version here or SpaceDock.
+
+Once downloaded and unzipped (if a .zip file), go into the BeyondJool1431Package.
+
+<img width="1728" alt="Screenshot 2025-02-14 at 10 26 12 PM" src="https://github.com/user-attachments/assets/7f55d9da-2f8c-4487-be80-d4e49828843d" />
+
 
