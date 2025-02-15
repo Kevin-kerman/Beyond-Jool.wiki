@@ -16,6 +16,12 @@ Once downloaded and unzipped (if a .zip file), go into the BeyondJool1431Package
 
 <img width="1728" alt="Screenshot 2025-02-14 at 10 26 12 PM" src="https://github.com/user-attachments/assets/7f55d9da-2f8c-4487-be80-d4e49828843d" />
 
+Then, open up the folder of your KSP- should look something like this- the important part is it has the Gamedata file.
+In steam, you may access it via Manage and Browse Local Files
+
+<img width="1728" alt="Screenshot 2025-02-14 at 10 35 29 PM" src="https://github.com/user-attachments/assets/23fbd26f-98b3-456d-8b58-41ff99b50353" />
+
+
 
 
 
