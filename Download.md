@@ -21,7 +21,20 @@ In steam, you may access it via Manage and Browse Local Files
 
 <img width="1728" alt="Screenshot 2025-02-14 at 10 35 29 PM" src="https://github.com/user-attachments/assets/23fbd26f-98b3-456d-8b58-41ff99b50353" />
 
+Be sure to insert 000_NiakoUtils and 001_DuckweedUtils into Gamedata.
 
+If your computer says the files already exist, you may replace them, it will not cause harm to your other planet mods.
 
+<img width="1728" alt="Screenshot 2025-02-14 at 10 40 28 PM" src="https://github.com/user-attachments/assets/720fd4e8-0e2f-48fb-88f9-78dd7db594cc" />
+
+If you want to install BJ as is, without Eeloo as a moon or Robau Belt dwarf planet, or Anune and its suite, etc, simply insert the Beyond Jool folder into Gamedata and voila! You have successfully downloaded Beyond Jool.
+
+# Installing Extras
+
+To install Anune, insert the AnuneExpansion folder into the BeyondJool folder. That's it.
+
+To install Eeloo as a moon, insert Eeloo.cfg from Extras into the BeyondJool folder.
+
+To install Eeloo as a dwarf planet, insert Eeloo2.cfg from Extras into the BeyondJool folder.
 
 
