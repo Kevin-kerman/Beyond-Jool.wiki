@@ -1,7 +1,7 @@
 # Other Options
 CKAN is also available, but some features will not be available- including, but not limited to-
 
-Anune, the third giant.
+The Neonian Binary system
 
 Eeloo as a moon of Sarkin
 
@@ -10,7 +10,7 @@ Eeloo as a moon of Sarkin
 (using Mac as example, but same idea)
 
 To start, make sure you have [https://forum.kerbalspaceprogram.com/topic/200143-112x-kopernicus-stable-branch-last-updated-february-10th-2025/](Kopernicus).
-Then, download latest (1.4.3.1) version here or SpaceDock.
+Then, download latest (2.0.0) version here or SpaceDock.
 
 Once downloaded and unzipped (if a .zip file), go into the BeyondJool1431Package.
 
